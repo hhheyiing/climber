@@ -1,0 +1,29 @@
+{
+    "configurations": [
+        {
+            "name": "STM32G030 (Keil ARMCC5)",
+            "includePath": [
+                "${workspaceFolder}/Core/Inc",
+                "${workspaceFolder}/Drivers/STM32G0xx_HAL_Driver/Inc",
+                "${workspaceFolder}/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy",
+                "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32G0xx/Include",
+                "${workspaceFolder}/Drivers/CMSIS/Include",
+                "${workspaceFolder}/MDK-ARM"
+            ],
+            "defines": [
+                "USE_HAL_DRIVER",
+                "STM32G030xx",
+                "__CC_ARM",
+                "__ARMCC_VERSION=5060528"
+            ],
+            "compilerPath": "E:\\keil5\\ARM\\ARMCC\\Bin\\armcc.exe",
+            "compilerArgs": [
+                "--cpu=Cortex-M0+"
+            ],
+            "cStandard": "c11",
+            "cppStandard": "c++14",
+            "intelliSenseMode": "windows-gcc-arm"
+        }
+    ],
+    "version": 4
+}

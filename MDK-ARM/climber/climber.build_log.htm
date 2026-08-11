@@ -1,0 +1,228 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.36.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: text text, text, LIC=8VRJ7-EEH4S-56PQ2-9F110-ILF2V-JWC1M
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.36.0.0
+Toolchain Path:  E:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.36.0.0
+Dialog DLL:      DARMCM1.DLL V1.19.4.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.9.0
+Dialog DLL:      TARMCM1.DLL V1.14.4.0
+ 
+<h2>Project:</h2>
+E:\desktop\riqi-2026\7-10\climber\MDK-ARM\climber.uvprojx
+Project File Date:  05/07/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'E:\keil5\ARM\ARMCC\Bin'
+Build target 'climber'
+compiling PWM.c...
+all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+all.h(76): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+all.h(77): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+all.h(80): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+all.h(85): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+all.h(86): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+all.h(87): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+all.h(88): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+all.h(89): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+PWM.c: 10 warnings, 0 errors
+compiling uart.c...
+all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+all.h(76): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+all.h(77): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+all.h(80): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+all.h(85): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+all.h(86): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+all.h(87): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+all.h(88): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+all.h(89): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+uart.c(80): warning:  #167-D: argument of type "volatile uint8_t *" is incompatible with parameter of type "uint8_t *"
+          HAL_UART_Receive_IT(&huart1, &rx_byte, 1);
+uart.c(152): warning:  #167-D: argument of type "volatile uint8_t *" is incompatible with parameter of type "uint8_t *"
+          HAL_UART_Receive_IT(&huart1, &rx_byte, 1);
+uart.c(154): warning:  #167-D: argument of type "volatile uint8_t *" is incompatible with parameter of type "uint8_t *"
+          return_state=HAL_UART_Receive_IT(&huart1, &rx_byte,1);
+uart.c(165): warning:  #167-D: argument of type "volatile uint8_t *" is incompatible with parameter of type "uint8_t *"
+  			return_state=HAL_UART_Receive_IT(&huart1, &rx_byte,1);
+uart.c: 14 warnings, 0 errors
+compiling main.c...
+../MDK-ARM/all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+../MDK-ARM/all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+../MDK-ARM/all.h(76): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+../MDK-ARM/all.h(77): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+../MDK-ARM/all.h(80): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+../MDK-ARM/all.h(85): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+../MDK-ARM/all.h(86): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+../MDK-ARM/all.h(87): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+../MDK-ARM/all.h(88): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+../MDK-ARM/all.h(89): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+../Core/Src/main.c(109): warning:  #167-D: argument of type "volatile uint8_t *" is incompatible with parameter of type "uint8_t *"
+      HAL_UART_Receive_IT(&huart1, &rx_byte, 1);
+../Core/Src/main.c(186): warning:  #167-D: argument of type "volatile uint8_t *" is incompatible with parameter of type "uint8_t *"
+              HAL_UART_Receive_IT(&huart1, &rx_byte, 1);
+../Core/Src/main.c: 12 warnings, 0 errors
+compiling charge.c...
+all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+all.h(76): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+all.h(77): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+all.h(80): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+all.h(85): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+all.h(86): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+all.h(87): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+all.h(88): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+all.h(89): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+charge.c(26): warning:  #1-D: last line of file ends without a newline
+  }
+charge.c: 11 warnings, 0 errors
+compiling current_check.c...
+all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+all.h(76): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+all.h(77): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+all.h(80): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+all.h(85): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+all.h(86): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+all.h(87): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+all.h(88): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+all.h(89): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+current_check.c: 10 warnings, 0 errors
+compiling button.c...
+all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+all.h(76): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+all.h(77): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+all.h(80): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+all.h(85): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+all.h(86): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+all.h(87): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+all.h(88): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+all.h(89): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+button.c: 10 warnings, 0 errors
+compiling climber.c...
+all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+all.h(76): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+all.h(77): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+all.h(80): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+all.h(85): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+all.h(86): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+all.h(87): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+all.h(88): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+all.h(89): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+climber.c: 10 warnings, 0 errors
+linking...
+Program Size: Code=25472 RO-data=516 RW-data=144 ZI-data=1968  
+FromELF: creating hex file...
+"climber\climber.axf" - 0 Error(s), 77 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.8.0.pack
+                ARM.CMSIS.5.8.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.5.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32G0xx_DFP.1.3.0.pack
+                Keil.STM32G0xx_DFP.1.3.0
+                STMicroelectronics STM32G0 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_climber
+  E:\keil5\ARM\PACK\ARM\CMSIS\5.8.0\CMSIS\Core\Include
+  E:\keil5\ARM\PACK\Keil\STM32G0xx_DFP\1.3.0\Drivers\CMSIS\Device\ST\STM32G0xx\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.5.0
+      Include file:  CMSIS\Core\Include\tz_context.h
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>

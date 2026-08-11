@@ -1,0 +1,73 @@
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'E:\keil5\ARM\ARMCC\Bin'
+Build target 'climber'
+compiling button.c...
+all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+all.h(53): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+all.h(54): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+all.h(57): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+all.h(61): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+all.h(62): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+all.h(63): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+all.h(64): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+all.h(65): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+button.c: 10 warnings, 0 errors
+compiling current_check.c...
+all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+all.h(53): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+all.h(54): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+all.h(57): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+all.h(61): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+all.h(62): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+all.h(63): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+all.h(64): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+all.h(65): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+current_check.c: 10 warnings, 0 errors
+compiling climber.c...
+all.h(19): warning:  #1295-D: Deprecated declaration TIM1_Init - give arg types
+  void TIM1_Init();
+all.h(20): warning:  #1295-D: Deprecated declaration TIM3_Init - give arg types
+  void TIM3_Init();
+all.h(53): warning:  #1295-D: Deprecated declaration ChangePWM_main - give arg types
+  void ChangePWM_main();
+all.h(54): warning:  #1295-D: Deprecated declaration Mechanical_Brake_unlock - give arg types
+  void Mechanical_Brake_unlock();
+all.h(57): warning:  #1295-D: Deprecated declaration Mechanical_Brake_lockup - give arg types
+  void Mechanical_Brake_lockup();
+all.h(61): warning:  #1295-D: Deprecated declaration button_main - give arg types
+  void button_main();
+all.h(62): warning:  #1295-D: Deprecated declaration auto_stop_atzerospeed - give arg types
+  void auto_stop_atzerospeed();
+all.h(63): warning:  #1295-D: Deprecated declaration charge_at_lockup - give arg types
+  void charge_at_lockup();
+all.h(64): warning:  #1295-D: Deprecated declaration Get_current_and_protect - give arg types
+  void Get_current_and_protect();
+all.h(65): warning:  #1295-D: Deprecated declaration ADC_init - give arg types
+  void ADC_init();
+climber.c: 10 warnings, 0 errors
+linking...
+Program Size: Code=23052 RO-data=492 RW-data=120 ZI-data=1808  
+FromELF: creating hex file...
+"climber\climber.axf" - 0 Error(s), 30 Warning(s).
+Build Time Elapsed:  00:00:03
